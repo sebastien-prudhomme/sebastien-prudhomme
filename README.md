@@ -50,11 +50,11 @@
 
 #### ⭐ Recent Stars
 
+- [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (today)
+- [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (today)
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin. (1 day ago)
 - [Gsync/jobsync](https://github.com/Gsync/jobsync) - Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private. (1 day ago)
 - [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) - Open-source status page, incident response and uptime monitoring (3 days ago)
-- [coolify-terraform/terraform-provider-coolify](https://github.com/coolify-terraform/terraform-provider-coolify) - Terraform provider for Coolify: manage 76 resources, 88 data sources, 2200&#43; tests. Self-hosted PaaS as code. (1 week ago)
-- [venslabs/vens](https://github.com/venslabs/vens) - Prioritize vulnerabilities by real risk, not just the generic CVSS score (3 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
