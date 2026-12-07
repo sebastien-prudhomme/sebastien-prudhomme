@@ -20,17 +20,17 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.73.0-nightly.20261207.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) ([v1.2.51](https://github.com/cowboysysop/docker-pytest/releases/tag/v1.2.51), 1 week ago) - Docker Image for Pytest
 - [cowboysysop/charts](https://github.com/cowboysysop/charts) ([kroki-6.2.0](https://github.com/cowboysysop/charts/releases/tag/kroki-6.2.0), 2 months ago) - Cowboy Sysop Charts
 
 #### 🔨 My recent Pull Requests
 
+- [ci: update crazy-max/ghaction-import-gpg action to v7.1.0](https://github.com/cowboysysop/charts/pull/1049) on [cowboysysop/charts](https://github.com/cowboysysop/charts) (today)
 - [ci: update dependency node to v26](https://github.com/cowboysysop/docker-pytest/pull/653) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (1 week ago)
 - [ci: update renovatebot/github-action action to v48](https://github.com/sebastien-prudhomme/cowboysysop-charts-test/pull/59) on [sebastien-prudhomme/cowboysysop-charts-test](https://github.com/sebastien-prudhomme/cowboysysop-charts-test) (1 week ago)
 - [ci: update ghcr.io/renovatebot/renovate docker tag to v45](https://github.com/sebastien-prudhomme/cowboysysop-charts-test/pull/58) on [sebastien-prudhomme/cowboysysop-charts-test](https://github.com/sebastien-prudhomme/cowboysysop-charts-test) (1 week ago)
 - [ci: update dependency conventional-changelog-conventionalcommits to v10](https://github.com/cowboysysop/docker-pytest/pull/652) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (1 week ago)
-- [fix: update grpcio to v1.85.4](https://github.com/cowboysysop/docker-pytest/pull/651) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (1 week ago)
 
 #### 📜 My recent blog posts
 
