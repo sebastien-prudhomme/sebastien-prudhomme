@@ -20,13 +20,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.73.0-nightly.20261208.g1de1add13](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) ([v1.2.51](https://github.com/cowboysysop/docker-pytest/releases/tag/v1.2.51), 1 week ago) - Docker Image for Pytest
 - [cowboysysop/charts](https://github.com/cowboysysop/charts) ([kroki-6.2.0](https://github.com/cowboysysop/charts/releases/tag/kroki-6.2.0), 2 months ago) - Cowboy Sysop Charts
 
 #### 🔨 My recent Pull Requests
 
-- [ci: update crazy-max/ghaction-import-gpg action to v7.1.0](https://github.com/cowboysysop/charts/pull/1049) on [cowboysysop/charts](https://github.com/cowboysysop/charts) (today)
+- [ci: update crazy-max/ghaction-import-gpg action to v7.1.0](https://github.com/cowboysysop/charts/pull/1049) on [cowboysysop/charts](https://github.com/cowboysysop/charts) (1 day ago)
 - [ci: update dependency node to v26](https://github.com/cowboysysop/docker-pytest/pull/653) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (1 week ago)
 - [ci: update renovatebot/github-action action to v48](https://github.com/sebastien-prudhomme/cowboysysop-charts-test/pull/59) on [sebastien-prudhomme/cowboysysop-charts-test](https://github.com/sebastien-prudhomme/cowboysysop-charts-test) (1 week ago)
 - [ci: update ghcr.io/renovatebot/renovate docker tag to v45](https://github.com/sebastien-prudhomme/cowboysysop-charts-test/pull/58) on [sebastien-prudhomme/cowboysysop-charts-test](https://github.com/sebastien-prudhomme/cowboysysop-charts-test) (1 week ago)
@@ -50,11 +50,11 @@
 
 #### ⭐ Recent Stars
 
-- [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (2 days ago)
-- [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (2 days ago)
-- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin. (3 days ago)
-- [Gsync/jobsync](https://github.com/Gsync/jobsync) - Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private. (3 days ago)
-- [openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus) - Open-source status page, incident response and uptime monitoring (5 days ago)
+- [RacineDeA/isomesh](https://github.com/RacineDeA/isomesh) - Schémas d&#39;infrastructure IT isométriques, collaboratifs en temps réel et auto-hébergés. Zéro dépendance, Docker, Windows, macOS, Linux. (1 day ago)
+- [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (3 days ago)
+- [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (3 days ago)
+- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin. (4 days ago)
+- [Gsync/jobsync](https://github.com/Gsync/jobsync) - Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private. (4 days ago)
 
 #### 👯 Check out some of my recent followers
 
