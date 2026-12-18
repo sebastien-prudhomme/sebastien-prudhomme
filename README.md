@@ -4,7 +4,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) - Docker Image for Pytest (3 days ago)
+- [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) - Docker Image for Pytest (4 days ago)
 - [sebastien-prudhomme/cowboysysop-website](https://github.com/sebastien-prudhomme/cowboysysop-website) -  (3 weeks ago)
 - [cowboysysop/charts](https://github.com/cowboysysop/charts) - Cowboy Sysop Charts (2 months ago)
 - [sebastien-prudhomme/scorpion](https://github.com/sebastien-prudhomme/scorpion) -  (2 months ago)
@@ -20,17 +20,17 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.75.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) ([v1.2.52](https://github.com/cowboysysop/docker-pytest/releases/tag/v1.2.52), 1 week ago) - Docker Image for Pytest
 - [cowboysysop/charts](https://github.com/cowboysysop/charts) ([kroki-6.2.0](https://github.com/cowboysysop/charts/releases/tag/kroki-6.2.0), 2 months ago) - Cowboy Sysop Charts
 
 #### 🔨 My recent Pull Requests
 
-- [fix: update dependency mcp to v2](https://github.com/cowboysysop/docker-pytest/pull/666) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (4 days ago)
-- [ci: update super-linter/super-linter action to v9](https://github.com/cowboysysop/docker-pytest/pull/665) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (4 days ago)
-- [ci: update renovatebot/github-action action to v48](https://github.com/cowboysysop/docker-pytest/pull/664) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (4 days ago)
-- [ci: update docker/metadata-action action to v6](https://github.com/cowboysysop/docker-pytest/pull/663) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (4 days ago)
-- [ci: update docker/login-action action to v4](https://github.com/cowboysysop/docker-pytest/pull/662) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (4 days ago)
+- [fix: update dependency mcp to v2](https://github.com/cowboysysop/docker-pytest/pull/666) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (5 days ago)
+- [ci: update super-linter/super-linter action to v9](https://github.com/cowboysysop/docker-pytest/pull/665) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (5 days ago)
+- [ci: update renovatebot/github-action action to v48](https://github.com/cowboysysop/docker-pytest/pull/664) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (5 days ago)
+- [ci: update docker/metadata-action action to v6](https://github.com/cowboysysop/docker-pytest/pull/663) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (5 days ago)
+- [ci: update docker/login-action action to v4](https://github.com/cowboysysop/docker-pytest/pull/662) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (5 days ago)
 
 #### 📜 My recent blog posts
 
@@ -53,8 +53,8 @@
 - [RacineDeA/isomesh](https://github.com/RacineDeA/isomesh) - Schémas d&#39;infrastructure IT isométriques, collaboratifs en temps réel et auto-hébergés. Zéro dépendance, Docker, Windows, macOS, Linux. (1 week ago)
 - [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (1 week ago)
 - [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (1 week ago)
-- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. (1 week ago)
-- [Gsync/jobsync](https://github.com/Gsync/jobsync) - Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private. (1 week ago)
+- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. (2 weeks ago)
+- [Gsync/jobsync](https://github.com/Gsync/jobsync) - Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private. (2 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
