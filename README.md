@@ -26,11 +26,11 @@
 
 #### 🔨 My recent Pull Requests
 
+- [test: update dependency pytest-testinfra to v11](https://github.com/cowboysysop/docker-pytest/pull/667) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (today)
 - [fix: update dependency mcp to v2](https://github.com/cowboysysop/docker-pytest/pull/666) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update super-linter/super-linter action to v9](https://github.com/cowboysysop/docker-pytest/pull/665) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update renovatebot/github-action action to v48](https://github.com/cowboysysop/docker-pytest/pull/664) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update docker/metadata-action action to v6](https://github.com/cowboysysop/docker-pytest/pull/663) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
-- [ci: update docker/login-action action to v4](https://github.com/cowboysysop/docker-pytest/pull/662) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 
 #### 📜 My recent blog posts
 
