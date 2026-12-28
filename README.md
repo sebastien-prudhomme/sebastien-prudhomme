@@ -26,7 +26,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [test: update dependency pytest-testinfra to v11](https://github.com/cowboysysop/docker-pytest/pull/667) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (today)
+- [test: update dependency pytest-testinfra to v11](https://github.com/cowboysysop/docker-pytest/pull/667) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (1 day ago)
 - [fix: update dependency mcp to v2](https://github.com/cowboysysop/docker-pytest/pull/666) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update super-linter/super-linter action to v9](https://github.com/cowboysysop/docker-pytest/pull/665) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update renovatebot/github-action action to v48](https://github.com/cowboysysop/docker-pytest/pull/664) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
@@ -50,7 +50,7 @@
 
 #### ⭐ Recent Stars
 
-- [RacineDeA/isomesh](https://github.com/RacineDeA/isomesh) - Schémas d&#39;infrastructure IT isométriques, collaboratifs en temps réel et auto-hébergés. Zéro dépendance, Docker, Windows, macOS, Linux. (2 weeks ago)
+- [RacineDeA/isomesh](https://github.com/RacineDeA/isomesh) - Schémas d&#39;infrastructure IT isométriques, collaboratifs en temps réel et auto-hébergés. Zéro dépendance, Docker, Windows, macOS, Linux. (3 weeks ago)
 - [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (3 weeks ago)
 - [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (3 weeks ago)
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. (3 weeks ago)
