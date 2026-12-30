@@ -50,11 +50,11 @@
 
 #### ⭐ Recent Stars
 
+- [apache/devlake](https://github.com/apache/devlake) - Apache DevLake is an open-source dev data platform to ingest, analyze, and visualize the fragmented data from DevOps tools, extracting insights for engineering excellence, developer experience, and community growth. (today)
 - [RacineDeA/isomesh](https://github.com/RacineDeA/isomesh) - Schémas d&#39;infrastructure IT isométriques, collaboratifs en temps réel et auto-hébergés. Zéro dépendance, Docker, Windows, macOS, Linux. (3 weeks ago)
 - [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (3 weeks ago)
 - [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (3 weeks ago)
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder with a shared map of who&#39;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. (3 weeks ago)
-- [Gsync/jobsync](https://github.com/Gsync/jobsync) - Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private. (3 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
