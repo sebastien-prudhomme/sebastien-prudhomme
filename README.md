@@ -20,13 +20,13 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb), today) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) ([v1.2.54](https://github.com/cowboysysop/docker-pytest/releases/tag/v1.2.54), 1 week ago) - Docker Image for Pytest
-- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ([v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf), 1 week ago) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [cowboysysop/charts](https://github.com/cowboysysop/charts) ([kroki-6.2.0](https://github.com/cowboysysop/charts/releases/tag/kroki-6.2.0), 2 months ago) - Cowboy Sysop Charts
 
 #### 🔨 My recent Pull Requests
 
-- [test: update dependency pytest-testinfra to v11](https://github.com/cowboysysop/docker-pytest/pull/667) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (3 days ago)
+- [test: update dependency pytest-testinfra to v11](https://github.com/cowboysysop/docker-pytest/pull/667) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (4 days ago)
 - [fix: update dependency mcp to v2](https://github.com/cowboysysop/docker-pytest/pull/666) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update super-linter/super-linter action to v9](https://github.com/cowboysysop/docker-pytest/pull/665) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
 - [ci: update renovatebot/github-action action to v48](https://github.com/cowboysysop/docker-pytest/pull/664) on [cowboysysop/docker-pytest](https://github.com/cowboysysop/docker-pytest) (2 weeks ago)
@@ -34,7 +34,7 @@
 
 #### 📜 My recent blog posts
 
-- [Automatiser la configuration d&#39;Umami avec Terraform](https://www.cowboysysop.com/post/automatiser-la-configuration-d-umami-avec-terraform/) (9 months ago)
+- [Automatiser la configuration d&#39;Umami avec Terraform](https://www.cowboysysop.com/post/automatiser-la-configuration-d-umami-avec-terraform/) (10 months ago)
 - [Terraform : programmation impérative avec Cloud Development Kit](https://www.cowboysysop.com/post/terraform-programmation-imperative-avec-cloud-development-kit/) (6 years ago)
 - [Chaos Mesh : un générateur de chaos pour Kubernetes](https://www.cowboysysop.com/post/chaos-mesh-un-generateur-de-chaos-pour-kubernetes/) (6 years ago)
 - [Minikluster : un cluster Kubernetes d’expérimentation (partie 2)](https://www.cowboysysop.com/post/minikluster-un-cluster-kubernetes-d-experimentation-partie-2/) (8 years ago)
@@ -50,7 +50,7 @@
 
 #### ⭐ Recent Stars
 
-- [apache/devlake](https://github.com/apache/devlake) - Apache DevLake is an open-source dev data platform to ingest, analyze, and visualize the fragmented data from DevOps tools, extracting insights for engineering excellence, developer experience, and community growth. (today)
+- [apache/devlake](https://github.com/apache/devlake) - Apache DevLake is an open-source dev data platform to ingest, analyze, and visualize the fragmented data from DevOps tools, extracting insights for engineering excellence, developer experience, and community growth. (1 day ago)
 - [RacineDeA/isomesh](https://github.com/RacineDeA/isomesh) - Schémas d&#39;infrastructure IT isométriques, collaboratifs en temps réel et auto-hébergés. Zéro dépendance, Docker, Windows, macOS, Linux. (3 weeks ago)
 - [gilmararaujo/k8s-provisioner](https://github.com/gilmararaujo/k8s-provisioner) - CLI that provisions a full Kubernetes lab on Vagrant/VirtualBox: CRI-O, Calico, MetalLB, Istio&#43;Kiali, cert-manager, Vault&#43;VSO, etcd encryption, Keycloak OIDC, lab DNS (CoreDNS&#43;ExternalDNS), observability       (Prometheus/Grafana/Loki/Tempo), autoscaling (VPA/KEDA), backups (Velero&#43;etcd→SeaweedFS S3), local LLMs (Ollama). Runs on macOS/Linux/Win. (3 weeks ago)
 - [kOlapsis/palier](https://github.com/kOlapsis/palier) - Automatic updates for Docker Compose stacks: reads the release notes, has an AI plan the upgrade path (database majors included), applies it step by step with a checkpoint, and rolls back on failure. One Go binary. (3 weeks ago)
